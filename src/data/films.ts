@@ -1,4 +1,4 @@
-export type Genre = 'horror' | 'noir' | 'comedy' | 'scifi' | 'silent' | 'animation' | 'short';
+export type Genre = 'horror' | 'noir' | 'comedy' | 'scifi' | 'silent' | 'animation' | 'short' | 'drama' | 'documentary';
 
 export interface Film {
   /** URL-safe id, also the route segment (/watch/:id) */
@@ -574,7 +574,8 @@ export const films: Film[] = [
       "director": "Wallace Worsley",
       "genres": [
           "horror",
-          "silent"
+          "silent",
+          "drama"
       ],
       "runtime": 6043,
       "synopsis": "Lon Chaney plays Quasimodo, the bell ringer of Notre Dame, who risks everything for the gypsy dancer Esmeralda in medieval Paris.",
@@ -678,7 +679,8 @@ export const films: Film[] = [
       "year": 1925,
       "director": "Sergei Eisenstein",
       "genres": [
-          "silent"
+          "silent",
+          "drama"
       ],
       "runtime": 4381,
       "synopsis": "Sailors revolt against rotten food and brutal officers on a Russian warship, and the uprising spreads to Odessa. Home of the famous Odessa steps sequence.",
@@ -841,6 +843,334 @@ export const films: Film[] = [
       "featured": false,
       "hd": false
   },
+  {
+      "id": "meet-john-doe",
+      "title": "Meet John Doe",
+      "year": 1941,
+      "director": "Frank Capra",
+      "genres": [
+          "comedy",
+          "drama"
+      ],
+      "runtime": 7371,
+      "synopsis": "A fake letter to the editor turns a drifter into a national hero, and the people pulling his strings into something worse. Gary Cooper and Barbara Stanwyck.",
+      "video": "https://archive.org/download/meet_john_doe/meet_john_doe.mp4",
+      "still": "/stills/meet-john-doe.jpg",
+      "stillSmall": "/stills/meet-john-doe-sm.jpg",
+      "previewStart": 3685,
+      "source": "https://archive.org/details/meet_john_doe",
+      "license": "Public domain in the US. The copyright was not renewed (1969).",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "suddenly",
+      "title": "Suddenly",
+      "year": 1954,
+      "director": "Lewis Allen",
+      "genres": [
+          "noir"
+      ],
+      "runtime": 4533,
+      "synopsis": "Three killers take a family hostage in a quiet California town to wait for the president's train. Frank Sinatra plays the lead gunman.",
+      "video": "https://archive.org/download/suddenly/suddenly.mp4",
+      "still": "/stills/suddenly.jpg",
+      "stillSmall": "/stills/suddenly-sm.jpg",
+      "previewStart": 2810,
+      "source": "https://archive.org/details/suddenly",
+      "license": "Public domain in the US. The copyright was not renewed.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "my-favorite-brunette",
+      "title": "My Favorite Brunette",
+      "year": 1947,
+      "director": "Elliott Nugent",
+      "genres": [
+          "comedy",
+          "noir"
+      ],
+      "runtime": 5212,
+      "synopsis": "A baby photographer gets mistaken for a private eye and dragged into a murder plot. Bob Hope, Dorothy Lamour, Peter Lorre and Lon Chaney Jr.",
+      "video": "https://archive.org/download/my_favorite_brunette/my_favorite_brunette.mp4",
+      "still": "/stills/my-favorite-brunette.jpg",
+      "stillSmall": "/stills/my-favorite-brunette-sm.jpg",
+      "previewStart": 3909,
+      "source": "https://archive.org/details/my_favorite_brunette",
+      "license": "Public domain in the US. The copyright was not renewed (1975).",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "flying-deuces",
+      "title": "The Flying Deuces",
+      "year": 1939,
+      "director": "A. Edward Sutherland",
+      "genres": [
+          "comedy"
+      ],
+      "runtime": 4077,
+      "synopsis": "Laurel and Hardy join the French Foreign Legion to forget a heartbreak and get into one mess after another.",
+      "video": "https://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4",
+      "still": "/stills/flying-deuces.jpg",
+      "stillSmall": "/stills/flying-deuces-sm.jpg",
+      "previewStart": 1019,
+      "source": "https://archive.org/details/TheFlyingDeuces",
+      "license": "Public domain in the US. One of two Laurel and Hardy features whose copyright lapsed.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "sherlock-secret-weapon",
+      "title": "Sherlock Holmes and the Secret Weapon",
+      "year": 1943,
+      "director": "Roy William Neill",
+      "genres": [
+          "noir"
+      ],
+      "runtime": 4071,
+      "synopsis": "Holmes and Watson race Moriarty to protect a Swiss inventor and his bombsight in wartime London. Basil Rathbone and Nigel Bruce.",
+      "video": "https://archive.org/download/secret_weapon/sherlock_holmes_and_the_secret_weapon.mp4",
+      "still": "/stills/sherlock-secret-weapon.jpg",
+      "stillSmall": "/stills/sherlock-secret-weapon-sm.jpg",
+      "previewStart": 1547,
+      "source": "https://archive.org/details/secret_weapon",
+      "license": "Public domain in the US. One of four films in the series whose copyright lapsed.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "little-princess",
+      "title": "The Little Princess",
+      "year": 1939,
+      "director": "Walter Lang",
+      "genres": [
+          "drama"
+      ],
+      "runtime": 5566,
+      "synopsis": "Shirley Temple plays a girl at a London boarding school who loses everything when her father is reported dead in war. In Technicolor.",
+      "video": "https://archive.org/download/little_princess/little_princess.mp4",
+      "still": "/stills/little-princess.jpg",
+      "stillSmall": "/stills/little-princess-sm.jpg",
+      "previewStart": 1391,
+      "source": "https://archive.org/details/little_princess",
+      "license": "Public domain in the US. The copyright was not renewed (1968).",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "dressed-to-kill",
+      "title": "Dressed to Kill",
+      "year": 1946,
+      "director": "Roy William Neill",
+      "genres": [
+          "noir"
+      ],
+      "runtime": 4290,
+      "synopsis": "Holmes follows a trail of music boxes to a hidden stash of stolen plates. The last Basil Rathbone Sherlock Holmes film.",
+      "video": "https://archive.org/download/dressed_to_kill/dressed_to_kill.mp4",
+      "still": "/stills/dressed-to-kill.jpg",
+      "stillSmall": "/stills/dressed-to-kill-sm.jpg",
+      "previewStart": 1630,
+      "source": "https://archive.org/details/dressed_to_kill",
+      "license": "Public domain in the US. One of four films in the series whose copyright lapsed.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "superman-1941",
+      "title": "Superman",
+      "year": 1941,
+      "director": "Dave Fleischer",
+      "genres": [
+          "animation",
+          "short"
+      ],
+      "runtime": 620,
+      "synopsis": "The first Superman cartoon. Lois Lane chases a mad scientist's ransom plot, and the Man of Steel shows up to stop it.",
+      "video": "https://archive.org/download/superman_1941/superman_1941_512kb.mp4",
+      "still": "/stills/superman-1941.jpg",
+      "stillSmall": "/stills/superman-1941-sm.jpg",
+      "previewStart": 465,
+      "source": "https://archive.org/details/superman_1941",
+      "license": "Public domain in the US. The copyright was not renewed.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "mechanical-monsters",
+      "title": "Superman: The Mechanical Monsters",
+      "year": 1941,
+      "director": "Dave Fleischer",
+      "genres": [
+          "animation",
+          "short"
+      ],
+      "runtime": 614,
+      "synopsis": "A gang of giant flying robots robs banks across the city. Only Superman can stop them. Often called the best of the Fleischer cartoons.",
+      "video": "https://archive.org/download/superman_the_mechanical_monsters/superman_the_mechanical_monsters_512kb.mp4",
+      "still": "/stills/mechanical-monsters.jpg",
+      "stillSmall": "/stills/mechanical-monsters-sm.jpg",
+      "previewStart": 73,
+      "source": "https://archive.org/details/superman_the_mechanical_monsters",
+      "license": "Public domain in the US. The copyright was not renewed. Not tagged with a licence on archive.org, status taken from Wikipedia.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "hero",
+      "title": "Hero",
+      "year": 2018,
+      "director": "Daniel Martinez Lara",
+      "genres": [
+          "animation",
+          "short"
+      ],
+      "runtime": 236,
+      "synopsis": "A young hero in a hand drawn city trains hard to become a superhero, and learns what the job really asks of him.",
+      "video": "https://archive.org/download/hero_20260106/hero.mp4",
+      "still": "/stills/hero.jpg",
+      "stillSmall": "/stills/hero-sm.jpg",
+      "previewStart": 59,
+      "source": "https://archive.org/details/hero_20260106",
+      "license": "CC BY 4.0. Blender Studio, studio.blender.org",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "featured": false,
+      "hd": true
+  },
+  {
+      "id": "wing-it",
+      "title": "Wing It!",
+      "year": 2023,
+      "director": "Rik Schutte",
+      "genres": [
+          "animation",
+          "short"
+      ],
+      "runtime": 237,
+      "synopsis": "A cat and a dog pilot a patched together rocket ship on a mission that quickly goes wrong.",
+      "video": "https://archive.org/download/wing_it/wing_it.mp4",
+      "still": "/stills/wing-it.jpg",
+      "stillSmall": "/stills/wing-it-sm.jpg",
+      "previewStart": 118,
+      "source": "https://archive.org/details/wing_it",
+      "license": "CC BY 4.0. Blender Studio, studio.blender.org",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "featured": false,
+      "hd": true
+  },
+  {
+      "id": "valkaama",
+      "title": "Valkaama",
+      "year": 2010,
+      "director": "Tim Baumann",
+      "genres": [
+          "drama"
+      ],
+      "runtime": 5585,
+      "synopsis": "A quiet feature film about a man on a long trip east, made by an independent team and released as an open movie.",
+      "video": "https://archive.org/download/valkaama/Valkaama_720p.mp4",
+      "still": "/stills/valkaama.jpg",
+      "stillSmall": "/stills/valkaama-sm.jpg",
+      "previewStart": 3463,
+      "source": "https://archive.org/details/valkaama",
+      "license": "CC BY-SA 4.0. Tim Baumann and the Valkaama team.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "apollo-11-giant-leap",
+      "title": "Apollo 11: One Giant Leap for Mankind",
+      "year": 1969,
+      "director": "NASA",
+      "genres": [
+          "documentary"
+      ],
+      "runtime": 1652,
+      "synopsis": "The first landing on the Moon told through original NASA film, from launch to splashdown.",
+      "video": "https://archive.org/download/gov.archives.arc.7500/gov.archives.arc.7500_512kb.mp4",
+      "still": "/stills/apollo-11-giant-leap.jpg",
+      "stillSmall": "/stills/apollo-11-giant-leap-sm.jpg",
+      "previewStart": 1024,
+      "source": "https://archive.org/details/gov.archives.arc.7500",
+      "license": "Public domain. Work of the US government, from the US National Archives.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "eagle-has-landed",
+      "title": "The Eagle Has Landed: The Flight of Apollo 11",
+      "year": 1969,
+      "director": "NASA",
+      "genres": [
+          "documentary"
+      ],
+      "runtime": 1705,
+      "synopsis": "NASA's official film of the Apollo 11 mission, with the crew, the Moon walk and the trip home.",
+      "video": "https://archive.org/download/gov.archives.arc.45017/gov.archives.arc.45017_512kb.mp4",
+      "still": "/stills/eagle-has-landed.jpg",
+      "stillSmall": "/stills/eagle-has-landed-sm.jpg",
+      "previewStart": 426,
+      "source": "https://archive.org/details/gov.archives.arc.45017",
+      "license": "CC0 1.0. Work of the US government, from the US National Archives.",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "nanook",
+      "title": "Nanook of the North",
+      "year": 1922,
+      "director": "Robert J. Flaherty",
+      "genres": [
+          "documentary",
+          "silent"
+      ],
+      "runtime": 4677,
+      "synopsis": "A year in the life of an Inuit family in the Canadian Arctic. One of the first feature length documentaries.",
+      "video": "https://archive.org/download/nanookOfTheNorth1922/NanookOfTheNorth1922.mp4",
+      "still": "/stills/nanook.jpg",
+      "stillSmall": "/stills/nanook-sm.jpg",
+      "previewStart": 1169,
+      "source": "https://archive.org/details/nanookOfTheNorth1922",
+      "license": "Public domain in the US. Released in 1922. Not tagged with a licence on archive.org.",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "man-with-a-movie-camera",
+      "title": "Man with a Movie Camera",
+      "year": 1929,
+      "director": "Dziga Vertov",
+      "genres": [
+          "documentary",
+          "silent"
+      ],
+      "runtime": 4008,
+      "synopsis": "A day in the life of a Soviet city told with no story and no actors, only fast cutting and a camera that sees everything.",
+      "video": "https://archive.org/download/ChelovekskinoapparatomManWithAMovieCamera/Chelovek_s_kino-apparatom_512kb.mp4",
+      "still": "/stills/man-with-a-movie-camera.jpg",
+      "stillSmall": "/stills/man-with-a-movie-camera-sm.jpg",
+      "previewStart": 2004,
+      "source": "https://archive.org/details/ChelovekskinoapparatomManWithAMovieCamera",
+      "license": "Public domain in the US. Released in 1929.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
 ];
 
 export interface RowDef {
@@ -855,6 +1185,8 @@ export const rows: RowDef[] = [
   { id: 'comedy', title: 'Comedy', genre: 'comedy' },
   { id: 'scifi', title: 'Sci-fi', genre: 'scifi' },
   { id: 'silent', title: 'The Silent Era', genre: 'silent' },
+  { id: 'drama', title: 'Drama', genre: 'drama' },
+  { id: 'documentary', title: 'Documentaries', genre: 'documentary' },
   { id: 'animation', title: 'Animated Shorts', genre: 'animation' },
 ];
 
