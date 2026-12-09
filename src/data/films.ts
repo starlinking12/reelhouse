@@ -546,6 +546,301 @@ export const films: Film[] = [
       "featured": false,
       "hd": true
   },
+  {
+      "id": "haxan",
+      "title": "Häxan",
+      "year": 1922,
+      "director": "Benjamin Christensen",
+      "genres": [
+          "horror",
+          "silent"
+      ],
+      "runtime": 6292,
+      "synopsis": "A Swedish and Danish essay on witchcraft told in staged scenes, from medieval demons to the way we explain madness. Strange, grim and ahead of its time.",
+      "video": "https://archive.org/download/Haxan_tinted_and_subtitled/Haxan_512kb.mp4",
+      "still": "/stills/haxan.jpg",
+      "stillSmall": "/stills/haxan-sm.jpg",
+      "previewStart": 2202,
+      "source": "https://archive.org/details/Haxan_tinted_and_subtitled",
+      "license": "Public domain in the US. Released in 1922.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "hunchback",
+      "title": "The Hunchback of Notre Dame",
+      "year": 1923,
+      "director": "Wallace Worsley",
+      "genres": [
+          "horror",
+          "silent"
+      ],
+      "runtime": 6043,
+      "synopsis": "Lon Chaney plays Quasimodo, the bell ringer of Notre Dame, who risks everything for the gypsy dancer Esmeralda in medieval Paris.",
+      "video": "https://archive.org/download/The_Hunchback_of_Notre_Dame/The_Hunchback_of_Notre_Dame_512kb.mp4",
+      "still": "/stills/hunchback.jpg",
+      "stillSmall": "/stills/hunchback-sm.jpg",
+      "previewStart": 2115,
+      "source": "https://archive.org/details/The_Hunchback_of_Notre_Dame",
+      "license": "Public domain in the US. Released in 1923.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "phantom",
+      "title": "The Phantom of the Opera",
+      "year": 1925,
+      "director": "Rupert Julian",
+      "genres": [
+          "horror",
+          "silent"
+      ],
+      "runtime": 6388,
+      "synopsis": "A masked genius haunts the Paris Opera and will do anything to make the young singer Christine his star. Lon Chaney built his own makeup.",
+      "video": "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4",
+      "still": "/stills/phantom.jpg",
+      "stillSmall": "/stills/phantom-sm.jpg",
+      "previewStart": 1597,
+      "source": "https://archive.org/details/ThePhantomoftheOpera",
+      "license": "Public domain in the US. Released in 1925.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "golem",
+      "title": "The Golem: How He Came into the World",
+      "year": 1920,
+      "director": "Paul Wegener and Carl Boese",
+      "genres": [
+          "horror",
+          "silent"
+      ],
+      "runtime": 6083,
+      "synopsis": "In sixteenth century Prague a rabbi shapes a giant out of clay to protect his people, then loses control of it.",
+      "video": "https://archive.org/download/TheGolem_893/TheGolem_512kb.mp4",
+      "still": "/stills/golem.jpg",
+      "stillSmall": "/stills/golem-sm.jpg",
+      "previewStart": 2129,
+      "source": "https://archive.org/details/TheGolem_893",
+      "license": "Public domain in the US. Released in 1920.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "lost-world",
+      "title": "The Lost World",
+      "year": 1925,
+      "director": "Harry O. Hoyt",
+      "genres": [
+          "scifi",
+          "silent"
+      ],
+      "runtime": 4085,
+      "synopsis": "A stubborn professor leads an expedition to a South American plateau where dinosaurs still live. Stop motion creatures that inspired King Kong.",
+      "video": "https://archive.org/download/lost_world/lost_world.mp4",
+      "still": "/stills/lost-world.jpg",
+      "stillSmall": "/stills/lost-world-sm.jpg",
+      "previewStart": 2246,
+      "source": "https://archive.org/details/lost_world",
+      "license": "Public domain in the US. Released in 1925.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "20000-leagues",
+      "title": "20,000 Leagues Under the Sea",
+      "year": 1916,
+      "director": "Stuart Paton",
+      "genres": [
+          "scifi",
+          "silent"
+      ],
+      "runtime": 5922,
+      "synopsis": "Captain Nemo and his submarine Nautilus take a party of castaways through the deep in the first feature film of Jules Verne's novel, shot partly underwater.",
+      "video": "https://archive.org/download/20000LeaguesUndertheSea/20000_Leagues_Under_the_Sea_512kb.mp4",
+      "still": "/stills/20000-leagues.jpg",
+      "stillSmall": "/stills/20000-leagues-sm.jpg",
+      "previewStart": 2072,
+      "source": "https://archive.org/details/20000LeaguesUndertheSea",
+      "license": "Public domain in the US. Released in 1916.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "potemkin",
+      "title": "Battleship Potemkin",
+      "year": 1925,
+      "director": "Sergei Eisenstein",
+      "genres": [
+          "silent"
+      ],
+      "runtime": 4381,
+      "synopsis": "Sailors revolt against rotten food and brutal officers on a Russian warship, and the uprising spreads to Odessa. Home of the famous Odessa steps sequence.",
+      "video": "https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4",
+      "still": "/stills/potemkin.jpg",
+      "stillSmall": "/stills/potemkin-sm.jpg",
+      "previewStart": 2409,
+      "source": "https://archive.org/details/BattleshipPotemkin",
+      "license": "Public domain in the US. Released in 1925.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "cat-and-the-canary",
+      "title": "The Cat and the Canary",
+      "year": 1927,
+      "director": "Paul Leni",
+      "genres": [
+          "horror",
+          "comedy",
+          "silent"
+      ],
+      "runtime": 5039,
+      "synopsis": "Relatives gather in a creepy mansion at midnight for the reading of a rich man's will. Then the lights go out. The original old dark house movie.",
+      "video": "https://archive.org/download/The_Cat_and_the_Canary/The_Cat_and_the_Canary.mp4",
+      "still": "/stills/cat-and-the-canary.jpg",
+      "stillSmall": "/stills/cat-and-the-canary-sm.jpg",
+      "previewStart": 1259,
+      "source": "https://archive.org/details/The_Cat_and_the_Canary",
+      "license": "Public domain in the US. Released in 1927.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "the-pawnshop",
+      "title": "The Pawnshop",
+      "year": 1916,
+      "director": "Charlie Chaplin",
+      "genres": [
+          "comedy",
+          "silent",
+          "short"
+      ],
+      "runtime": 1221,
+      "synopsis": "Charlie works behind the counter of a pawnshop and turns a customer's alarm clock into a pile of springs. Pure slapstick.",
+      "video": "https://archive.org/download/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4",
+      "still": "/stills/the-pawnshop.jpg",
+      "stillSmall": "/stills/the-pawnshop-sm.jpg",
+      "previewStart": 549,
+      "source": "https://archive.org/details/CC_1916_10_02_ThePawnshop",
+      "license": "Public domain in the US. Released in 1916.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "the-count",
+      "title": "The Count",
+      "year": 1916,
+      "director": "Charlie Chaplin",
+      "genres": [
+          "comedy",
+          "silent",
+          "short"
+      ],
+      "runtime": 1210,
+      "synopsis": "A tailor's assistant crashes a society party posing as a count, and has to get through dinner without being found out.",
+      "video": "https://archive.org/download/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4",
+      "still": "/stills/the-count.jpg",
+      "stillSmall": "/stills/the-count-sm.jpg",
+      "previewStart": 544,
+      "source": "https://archive.org/details/CC_1916_09_04_TheCount",
+      "license": "Public domain in the US. Released in 1916.",
+      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+      "featured": false,
+      "hd": false
+  },
+  {
+      "id": "caminandes-llama-drama",
+      "title": "Caminandes 1: Llama Drama",
+      "year": 2013,
+      "director": "Pablo Vazquez",
+      "genres": [
+          "animation",
+          "short"
+      ],
+      "runtime": 90,
+      "synopsis": "Koro the llama just wants to cross the road and eat the greens on the other side. A fence and a lot of bad luck stand in his way.",
+      "video": "https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4",
+      "still": "/stills/caminandes-llama-drama.jpg",
+      "stillSmall": "/stills/caminandes-llama-drama-sm.jpg",
+      "previewStart": 13,
+      "source": "https://archive.org/details/Caminandes1LlamaDrama",
+      "license": "CC BY 3.0. Blender Foundation, caminandes.com",
+      "licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+      "featured": false,
+      "hd": true
+  },
+  {
+      "id": "caminandes-gran-dillama",
+      "title": "Caminandes 2: Gran Dillama",
+      "year": 2013,
+      "director": "Pablo Vazquez",
+      "genres": [
+          "animation",
+          "short"
+      ],
+      "runtime": 146,
+      "synopsis": "Koro is after a tasty thornbush behind an electric fence, and a very annoying penguin is not helping.",
+      "video": "https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4",
+      "still": "/stills/caminandes-gran-dillama.jpg",
+      "stillSmall": "/stills/caminandes-gran-dillama-sm.jpg",
+      "previewStart": 51,
+      "source": "https://archive.org/details/Caminandes2GranDillama",
+      "license": "CC BY 3.0. Blender Foundation, caminandes.com",
+      "licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+      "featured": false,
+      "hd": true
+  },
+  {
+      "id": "caminandes-llamigos",
+      "title": "Caminandes 3: Llamigos",
+      "year": 2016,
+      "director": "Pablo Vazquez",
+      "genres": [
+          "animation",
+          "short"
+      ],
+      "runtime": 150,
+      "synopsis": "Koro and Oti the penguin are stuck in a snowy valley with nothing to eat. A crazy plan is their best chance at lunch.",
+      "video": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
+      "still": "/stills/caminandes-llamigos.jpg",
+      "stillSmall": "/stills/caminandes-llamigos-sm.jpg",
+      "previewStart": 52,
+      "source": "https://archive.org/details/CaminandesLlamigos",
+      "license": "CC BY 3.0. Blender Foundation, caminandes.com",
+      "licenseUrl": "http://creativecommons.org/licenses/by/3.0/",
+      "featured": false,
+      "hd": true
+  },
+  {
+      "id": "sita-sings-the-blues",
+      "title": "Sita Sings the Blues",
+      "year": 2008,
+      "director": "Nina Paley",
+      "genres": [
+          "animation"
+      ],
+      "runtime": 4891,
+      "synopsis": "An ancient Indian epic and a modern breakup, told side by side with jazz era songs and four different animation styles. Made by one person.",
+      "video": "https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues.mp4",
+      "still": "/stills/sita-sings-the-blues.jpg",
+      "stillSmall": "/stills/sita-sings-the-blues-sm.jpg",
+      "previewStart": 1711,
+      "source": "https://archive.org/details/Sita_Sings_the_Blues",
+      "license": "CC0 public domain dedication by Nina Paley.",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "featured": false,
+      "hd": false
+  },
 ];
 
 export interface RowDef {
