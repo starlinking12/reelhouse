@@ -1022,7 +1022,7 @@ export const films: Film[] = [
       "stillSmall": "/stills/mechanical-monsters-sm.jpg",
       "previewStart": 73,
       "source": "https://archive.org/details/superman_the_mechanical_monsters",
-      "license": "Public domain in the US. The copyright was not renewed. Not tagged with a licence on archive.org, status taken from Wikipedia.",
+      "license": "Public domain in the US, according to Wikipedia: the copyright was not renewed. Not tagged with a licence on archive.org, and we have not checked the renewal records ourselves. Superman remains a DC trademark.",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "featured": false,
       "hd": false
@@ -1084,8 +1084,8 @@ export const films: Film[] = [
       "stillSmall": "/stills/valkaama-sm.jpg",
       "previewStart": 3463,
       "source": "https://archive.org/details/valkaama",
-      "license": "CC BY-SA 4.0. Tim Baumann and the Valkaama team.",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "license": "CC BY-SA 3.0. Tim Baumann and the Valkaama team. The filmmakers' own page states 3.0; the archive.org item is tagged 4.0 by its uploader.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "featured": false,
       "hd": false
   },
@@ -1145,7 +1145,7 @@ export const films: Film[] = [
       "stillSmall": "/stills/nanook-sm.jpg",
       "previewStart": 1169,
       "source": "https://archive.org/details/nanookOfTheNorth1922",
-      "license": "Public domain in the US. Released in 1922. Not tagged with a licence on archive.org.",
+      "license": "Public domain in the US: published in 1922, so its copyright has expired by age. Not tagged with a licence on archive.org. Status may differ outside the US.",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "featured": false,
       "hd": false
